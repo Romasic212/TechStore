@@ -1,0 +1,26 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: techstore-postgres
+    environment:
+      POSTGRES_DB: techstore
+      POSTGRES_USER: techstore
+      POSTGRES_PASSWORD: techstore
+    ports:
+      - "5432:5432"
+    volumes:
+      - techstore-postgres-data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend/TechStore.Api
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__TechStore: Host=postgres;Port=5432;Database=techstore;Username=techstore;Password=techstore
+    ports:
+      - "5180:8080"
+    depends_on:
+      - postgres
+
+volumes:
+  techstore-postgres-data:

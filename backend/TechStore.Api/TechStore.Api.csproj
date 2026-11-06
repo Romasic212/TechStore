@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The first educational iteration runs without external packages. The production
+         profile can add Microsoft.EntityFrameworkCore and Npgsql.EntityFrameworkCore.PostgreSQL. -->
+  </ItemGroup>
+
+</Project>
