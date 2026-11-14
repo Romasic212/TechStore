@@ -1,12 +1,25 @@
+# Build output directories
 bin/
 obj/
+
+# Frontend dependencies and build output
 node_modules/
 dist/
+
+# Local environment files
 .env
 .env.*
 !.env.example
+
+# Local package cache and working files
 work/
+
+# IDE user-specific settings
 *.user
 *.suo
+
+# Application and diagnostic logs
 *.log
 
+# Windows dynamic-link libraries
+*.dll
